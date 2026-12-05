@@ -1,0 +1,117 @@
+{
+  "source": "FAULTY-CAP-203",
+  "groups": {
+    "confirmed": {
+      "shipped": 3640,
+      "stock": 14560
+    },
+    "unknown": {
+      "shipped": 2860,
+      "stock": 11440
+    },
+    "not_linked": {
+      "shipped": 73500,
+      "stock": 294000
+    }
+  },
+  "evidence": {
+    "confirmed": [
+      {
+        "unit": "LINE-0000/UNIT-A-0000",
+        "inventory": "shipped",
+        "witness": [
+          "FAULTY-CAP-203",
+          "LINE-0000/cap-reel-A",
+          "LINE-0000/populated-boards",
+          "LINE-0000/UNIT-A-0000"
+        ]
+      },
+      {
+        "unit": "LINE-0000/UNIT-A-0001",
+        "inventory": "stock",
+        "witness": [
+          "FAULTY-CAP-203",
+          "LINE-0000/cap-reel-A",
+          "LINE-0000/populated-boards",
+          "LINE-0000/UNIT-A-0001"
+        ]
+      },
+      {
+        "unit": "LINE-0000/UNIT-A-0002",
+        "inventory": "stock",
+        "witness": [
+          "FAULTY-CAP-203",
+          "LINE-0000/cap-reel-A",
+          "LINE-0000/populated-boards",
+          "LINE-0000/UNIT-A-0002"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "unit": "LINE-0000/UNIT-C-0000",
+        "inventory": "shipped",
+        "witness": [
+          "LINE-0000/supplier-gap",
+          "LINE-0000/alternate-boards",
+          "LINE-0000/UNIT-C-0000"
+        ]
+      },
+      {
+        "unit": "LINE-0000/UNIT-C-0001",
+        "inventory": "stock",
+        "witness": [
+          "LINE-0000/supplier-gap",
+          "LINE-0000/alternate-boards",
+          "LINE-0000/UNIT-C-0001"
+        ]
+      },
+      {
+        "unit": "LINE-0000/UNIT-C-0002",
+        "inventory": "stock",
+        "witness": [
+          "LINE-0000/supplier-gap",
+          "LINE-0000/alternate-boards",
+          "LINE-0000/UNIT-C-0002"
+        ]
+      }
+    ],
+    "not_linked": [
+      {
+        "unit": "LINE-0000/UNIT-D-0000",
+        "inventory": "shipped",
+        "witness": []
+      },
+      {
+        "unit": "LINE-0000/UNIT-D-0001",
+        "inventory": "stock",
+        "witness": []
+      },
+      {
+        "unit": "LINE-0000/UNIT-D-0002",
+        "inventory": "stock",
+        "witness": []
+      }
+    ]
+  },
+  "impacted_nodes": 18565,
+  "graph": {
+    "lots": 407144,
+    "edges": 409000
+  },
+  "benchmark": {
+    "dataset": "synthetic",
+    "groups": 1000,
+    "units_per_line": 100,
+    "python": "3.12.10",
+    "sqlite": "3.49.1",
+    "db_bytes": 69943296,
+    "seconds": {
+      "generate": 1.551129,
+      "import_validate": 3.920135,
+      "forward_trace": 0.753739,
+      "reverse_trace": 1.083127
+    },
+    "oracle_matches": true
+  }
+}

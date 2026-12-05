@@ -1,0 +1,10 @@
+{
+  "lots": [
+    {"id":"CAP-bad","kind":"component","op":"purchase"},
+    {"id":"CAP-unknown","kind":"component","op":"external","incomplete":true},
+    {"id":"BOARD-01","kind":"batch","op":"split"},
+    {"id":"SERIAL-A","kind":"unit","op":"assembly","inventory":"shipped"},
+    {"id":"SERIAL-B","kind":"unit","op":"assembly","inventory":"stock"}
+  ],
+  "edges": [["CAP-bad","BOARD-01"],["BOARD-01","SERIAL-A"],["CAP-unknown","SERIAL-B"]]
+}
